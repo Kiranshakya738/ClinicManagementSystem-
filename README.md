@@ -1,1 +1,1 @@
-# ClinicManagementSystem-
+# HospitalManagementSystem-
